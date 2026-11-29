@@ -46,4 +46,4 @@ The project explores product distribution, inventory levels, pricing, markdowns,
 
 ## Dashboard Preview
 
-![Fashion Retail Analytics Dashboard](04_Screenshots/Fashion_Retail_Dashboard.png)
+![Fashion Retail Analytics Dashboard](04_Screenshots/Fashion_Retail_Analytics_Dashboard.png)
